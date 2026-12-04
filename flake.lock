@@ -16,11 +16,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795785384,
-        "narHash": "sha256-Xb+Bih2I4cVL3yS3iYrecKoIUejQsh+Gh2H9nXXQmWM=",
-        "rev": "7324fb76f9591503185d33b113790f858c9d5da2",
+        "lastModified": 1796390502,
+        "narHash": "sha256-VBImmsHy4nQeZ0CeG06WytT9dN7VoTjni49y8kxt7Yk=",
+        "rev": "a07b945b03d16493add3a64f47ea37816cc912a9",
         "type": "tarball",
-        "url": "https://code.linenisgreat.com/bats/archive/7324fb76f9591503185d33b113790f858c9d5da2.tar.gz"
+        "url": "https://code.linenisgreat.com/bats/archive/a07b945b03d16493add3a64f47ea37816cc912a9.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -73,15 +73,30 @@
         ]
       },
       "locked": {
-        "lastModified": 1795783589,
-        "narHash": "sha256-hglxA1RES7bNK0QeCMOrWOQzhdc1j5dfO8uqpXSaVoo=",
-        "rev": "ef7204222121c4f570bcf63d233af761f427b87e",
+        "lastModified": 1796388446,
+        "narHash": "sha256-aS9lV47Eu8+R7wj8JpL2AvCKaJ0GPp96d9y4QA/I5BA=",
+        "rev": "66bb9718b4a9e4bd67422a109f0367eec666de2b",
         "type": "tarball",
-        "url": "https://code.linenisgreat.com/conformist/archive/ef7204222121c4f570bcf63d233af761f427b87e.tar.gz"
+        "url": "https://code.linenisgreat.com/conformist/archive/66bb9718b4a9e4bd67422a109f0367eec666de2b.tar.gz"
       },
       "original": {
         "type": "tarball",
         "url": "https://code.linenisgreat.com/conformist/archive/master.tar.gz"
+      }
+    },
+    "crane": {
+      "locked": {
+        "lastModified": 1796168165,
+        "narHash": "sha256-YWX0RjFUUEPLpV0YAtHc9YNWkcR8Y7RDJ97E5Dmo5gE=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "5b11710bb76ad7a97764dc630775a89d34d8c019",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
       }
     },
     "flake-parts": {
@@ -92,11 +107,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793576659,
-        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -162,15 +177,56 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1795783033,
-        "narHash": "sha256-PIGHIGOtuOmRtpQ9sUHr7vGO8egmqC6leqdqHuaoqXs=",
-        "rev": "134750a8be076cfdbb260cd61922de1c048f9d6c",
+        "lastModified": 1796388000,
+        "narHash": "sha256-rxZrBXyBqH9dfK9Tvwsei20NqUsOU1gMTv+UAXCLuXE=",
+        "rev": "e91da66b567cdd49ae962f1c7774a6d0339198f1",
         "type": "tarball",
-        "url": "https://code.linenisgreat.com/igloo/archive/134750a8be076cfdbb260cd61922de1c048f9d6c.tar.gz"
+        "url": "https://code.linenisgreat.com/igloo/archive/e91da66b567cdd49ae962f1c7774a6d0339198f1.tar.gz"
       },
       "original": {
         "type": "tarball",
         "url": "https://code.linenisgreat.com/igloo/archive/master.tar.gz"
+      }
+    },
+    "langlang": {
+      "inputs": {
+        "bats": [
+          "ringmaster",
+          "piggy",
+          "bats"
+        ],
+        "conformist": [
+          "ringmaster",
+          "piggy",
+          "conformist"
+        ],
+        "igloo": [
+          "ringmaster",
+          "piggy",
+          "igloo"
+        ],
+        "nixpkgs-master": [
+          "ringmaster",
+          "piggy",
+          "nixpkgs-master"
+        ],
+        "tap": "tap",
+        "utils": [
+          "ringmaster",
+          "piggy",
+          "utils"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796391500,
+        "narHash": "sha256-6qhd8kR1h9z4Q4CqCDEblu6BJPzzpmSPFqxwLSmtE84=",
+        "rev": "bd706a64d9220f1247d3a04a7ef18ae20ef41736",
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/langlang/archive/bd706a64d9220f1247d3a04a7ef18ae20ef41736.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/langlang/archive/master.tar.gz"
       }
     },
     "nixpkgs": {
@@ -205,6 +261,63 @@
         "type": "github"
       }
     },
+    "nixpkgs-x86_64-darwin": {
+      "locked": {
+        "lastModified": 1796327253,
+        "narHash": "sha256-1DHFSf2dQ2ABvHKJupCZqobT5W9bkb7DhniJHME5o6Q=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "fc11a332bbf07e63dae2b3c12b70c03dd2bf3cec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.05-darwin",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "piggy": {
+      "inputs": {
+        "bats": [
+          "ringmaster",
+          "bats"
+        ],
+        "conformist": [
+          "ringmaster",
+          "conformist"
+        ],
+        "igloo": [
+          "ringmaster",
+          "igloo"
+        ],
+        "langlang": "langlang",
+        "nixpkgs-master": [
+          "ringmaster",
+          "nixpkgs-master"
+        ],
+        "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin",
+        "purse-first": [
+          "ringmaster",
+          "purse-first"
+        ],
+        "utils": [
+          "ringmaster",
+          "utils"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796391609,
+        "narHash": "sha256-IsJwZuzpEDGT8Gp+hHpr+Xljo35Sot1UeL8vIndeyE4=",
+        "rev": "0082dcf8e25015d7d0704cadabdc7611bd8da04b",
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/piggy/archive/0082dcf8e25015d7d0704cadabdc7611bd8da04b.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/piggy/archive/master.tar.gz"
+      }
+    },
     "purse-first": {
       "inputs": {
         "conformist": [
@@ -226,11 +339,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795784792,
-        "narHash": "sha256-+i2tTQLjxaHrzhxemOpc2AjzzkH4KIZ25SuGrky0nM4=",
-        "rev": "91d681abfd50d27b5aa488a1fa66f138a301e242",
+        "lastModified": 1796389834,
+        "narHash": "sha256-a5OfnndbzJd2fcvQ+Ht7OeMjr2YfcfIUHDCQvfGt2Rw=",
+        "rev": "e948a01cdda57d332444db97362ce281969f4c90",
         "type": "tarball",
-        "url": "https://code.linenisgreat.com/purse-first/archive/91d681abfd50d27b5aa488a1fa66f138a301e242.tar.gz"
+        "url": "https://code.linenisgreat.com/purse-first/archive/e948a01cdda57d332444db97362ce281969f4c90.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -251,17 +364,18 @@
         "nixpkgs-master": [
           "nixpkgs-master"
         ],
+        "piggy": "piggy",
         "purse-first": "purse-first",
         "utils": [
           "flake-utils"
         ]
       },
       "locked": {
-        "lastModified": 1795785647,
-        "narHash": "sha256-NwABZ1+LXk4bCP/F1Q4piBVf9f5bBVFT8ULTkxBQiP4=",
-        "rev": "063cb3cd50eef8c5e54da0105b2acfbc17489403",
+        "lastModified": 1796393589,
+        "narHash": "sha256-xKCqaZf9RJnerPstjqB32mYXiUaIVp4l/odtETr1ip4=",
+        "rev": "98f297dbe30f6b56ec758fd8e871364b472aaf60",
         "type": "tarball",
-        "url": "https://code.linenisgreat.com/ringmaster/archive/063cb3cd50eef8c5e54da0105b2acfbc17489403.tar.gz"
+        "url": "https://code.linenisgreat.com/ringmaster/archive/98f297dbe30f6b56ec758fd8e871364b472aaf60.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -279,6 +393,30 @@
         "ringmaster": "ringmaster"
       }
     },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "tap",
+          "igloo"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796353221,
+        "narHash": "sha256-tKpgnniZzHs0eu/1P+dvZ2admRcLS/nXtul1D0QUlgg=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "1928353e39033deab9c4e158c48ece41258878ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
     "systems": {
       "locked": {
         "lastModified": 1791244623,
@@ -294,6 +432,65 @@
         "type": "github"
       }
     },
+    "tap": {
+      "inputs": {
+        "bats": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "bats"
+        ],
+        "crane": "crane",
+        "gomod2nix": [
+          "ringmaster",
+          "piggy",
+          "purse-first",
+          "gomod2nix"
+        ],
+        "igloo": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "igloo"
+        ],
+        "nixpkgs-master": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "nixpkgs-master"
+        ],
+        "purse-first": [
+          "ringmaster",
+          "piggy",
+          "purse-first"
+        ],
+        "rust-overlay": "rust-overlay",
+        "treefmt-nix": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "igloo",
+          "treefmt-nix"
+        ],
+        "utils": [
+          "ringmaster",
+          "piggy",
+          "langlang",
+          "utils"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796390606,
+        "narHash": "sha256-b75cSp8Ye0ERxSjaf9msbOhrZFxoyUG2ZM59xQ9ezG0=",
+        "rev": "b934f13eb0e6f43e9715c1f2ffd439c57263d507",
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/tap/archive/b934f13eb0e6f43e9715c1f2ffd439c57263d507.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://code.linenisgreat.com/tap/archive/master.tar.gz"
+      }
+    },
     "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
@@ -302,11 +499,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795615686,
-        "narHash": "sha256-/C0FK2Fwq0aWE/GADYyYbAIdQeGfYBbWMin3tfks1NA=",
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "b7b56d3c8833016c650ca542b1230e6130299741",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
         "type": "github"
       },
       "original": {
